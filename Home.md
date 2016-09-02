@@ -9,3 +9,5 @@ We use F# for coding all the project because it's a functional language and it's
 Many ressources can be found here [Learn F#] (http://fsharp.org/learn.html) and I strongly encourage those you want to debate with F# to try [F# Koans](https://github.com/ChrisMarinos/FSharpKoans#functional-koans---f). For me it is my first important experience with F# and functional programing. Please don't be afraid by my lake of style !!! I am totally open to every proposal 👍 
 
 Moreover, many article can be found on internet on the bandit problem and in first place [Wikipedia] (https://en.wikipedia.org/wiki/Multi-armed_bandit). The references presented in this internet page is a good starting point for anyone interested in the subject.
+
+![Fun Bandits](http://www.primarydigit.com/uploads/2/0/1/6/20168087/2155136_orig.png?387)
